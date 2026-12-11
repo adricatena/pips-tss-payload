@@ -1,8 +1,8 @@
-import netlify from '@netlify/vite-plugin-tanstack-start'
 import { withPayload } from '@payloadcms/tanstack-start'
 import { tanstackStart } from '@tanstack/react-start/plugin/vite'
 import viteReact from '@vitejs/plugin-react'
 import rsc from '@vitejs/plugin-rsc'
+import { nitro } from 'nitro/vite'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
@@ -15,8 +15,8 @@ export default defineConfig(
       plugins: [
         rsc(pluginOptions.rsc),
         tanstackStart(pluginOptions.tanstackStart),
+        nitro(),
         viteReact(pluginOptions.react),
-        netlify(),
       ],
       resolve: {
         alias: {

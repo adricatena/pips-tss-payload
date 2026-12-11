@@ -18,6 +18,7 @@
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
+    "@payloadcms/db-mongodb": "4.0.0-beta.14",
     "@payloadcms/graphql": "4.0.0-beta.14",
     "@payloadcms/plugin-mcp": "4.0.0-beta.14",
     "@payloadcms/richtext-lexical": "4.0.0-beta.14",
@@ -28,12 +29,12 @@
     "cross-env": "10.1.0",
     "dotenv": "16.4.7",
     "graphql": "^16.8.1",
+    "nitro": "^3.0.261211-rc",
     "payload": "4.0.0-beta.14",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "srvx": "1.0.8",
-    "vite": "8.3.0",
-    "@payloadcms/db-mongodb": "4.0.0-beta.14"
+    "vite": "8.3.0"
   },
   "devDependencies": {
     "@eslint/js": "9.39.2",
