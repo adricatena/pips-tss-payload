@@ -1,3 +1,4 @@
+import netlify from '@netlify/vite-plugin-tanstack-start'
 import { withPayload } from '@payloadcms/tanstack-start'
 import { tanstackStart } from '@tanstack/react-start/plugin/vite'
 import viteReact from '@vitejs/plugin-react'
@@ -15,6 +16,7 @@ export default defineConfig(
         rsc(pluginOptions.rsc),
         tanstackStart(pluginOptions.tanstackStart),
         viteReact(pluginOptions.react),
+        netlify(),
       ],
       resolve: {
         alias: {
